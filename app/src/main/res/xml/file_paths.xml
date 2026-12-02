@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider roots. Only cache/shared is exposed: nothing else in the app's storage can be shared. -->
+<paths>
+    <cache-path
+        name="shared"
+        path="shared/" />
+</paths>

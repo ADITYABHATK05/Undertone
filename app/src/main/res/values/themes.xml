@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Undertone" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0C0C12</item>
+    </style>
+</resources>

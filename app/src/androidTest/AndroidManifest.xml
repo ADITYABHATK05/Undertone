@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Test-only receiver: it lives in the test APK, so it runs under a different UID from the app, like another
+        app receiving a share. It has no intent filter, so it never shows up in anyone's share sheet.
+    -->
+    <application>
+        <activity
+            android:name="com.aditya.undertone.android.ShareReceiverActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" />
+    </application>
+</manifest>
